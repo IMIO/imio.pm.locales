@@ -2,9 +2,12 @@ Changelog
 =========
 
 
-4.2.33.7 (unreleased)
----------------------
+5.0 (unreleased)
+----------------
 
+- Plone 6.2 / Python 3.10-3.13, drop Plone 4 and Python 2: pkgutil-style `imio` and `imio.pm` namespaces,
+  test buildout, GitHub Actions and a test of the registered translations.
+  [chris-adam]
 - Removed msgids ` [only previewable]`, ` [PDF required]`, `Elements to export in PDF`,
   `export_pdf_descr` and `no_annexes` from `PloneMeeting` domain, the item export
   PDF form, its vocabulary and the checkbox widget now come from `imio.annex`
