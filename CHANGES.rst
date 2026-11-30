@@ -5,6 +5,10 @@ Changelog
 4.2.33.7 (unreleased)
 ---------------------
 
+- Added msgids `template_annex_type`, `template_annex_type_descr`, `template_annex_data_expr`
+  and `template_annex_data_expr_descr` in `collective.documentgenerator` domain
+  for the new `ConfigurablePODTemplate` fields of `Products.PloneMeeting`.
+  [gbastien]
 - Removed msgids ` [only previewable]`, ` [PDF required]`, `Elements to export in PDF`,
   `export_pdf_descr` and `no_annexes` from `PloneMeeting` domain, the item export
   PDF form, its vocabulary and the checkbox widget now come from `imio.annex`
