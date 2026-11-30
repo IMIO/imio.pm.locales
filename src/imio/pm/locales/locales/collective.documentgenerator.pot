@@ -61,6 +61,6 @@ msgstr ""
 msgid "template_annex_data_expr"
 msgstr ""
 
-#. Default: "TAL expression returning a dict, its keys are the only names available in the annex used as template.  Values must be texts or None.  A value may also be an image (like the signature of a person), it replaces the image of the annex having the same name, an image of the annex having the name of a key whose value is None is removed.  The expression receives 'context', the element the document is generated on, 'tool' and 'cfg'.  For example : python: {'title': context.Title(), 'signature': portal.contacts.person1.signature}"
+#. Default: "TAL expression returning a dict, its keys are the only names available in the annex used as template.  Values must be texts or None.  A value may also be an image (like the signature of a person), it replaces the image of the annex having the same name, an image of the annex having the name of a key whose value is None is removed.  The expression receives the usual names: 'context' and 'obj', the element the document is generated on, 'item' or 'meeting' depending on this element ('meeting' is also the meeting of an item), 'pod_template', 'tool', 'cfg', 'user', 'catalog' and the utils ('pm_utils', 'imio_history_utils', ...).  For example : python: {'title': context.Title(), 'signature': portal.contacts.person1.signature}"
 msgid "template_annex_data_expr_descr"
 msgstr ""
