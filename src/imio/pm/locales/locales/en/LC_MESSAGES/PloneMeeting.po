@@ -19,6 +19,10 @@ msgstr ""
 msgid " [holds scan_id]"
 msgstr " [holds scan_id]"
 
+#. Default: " [${formats} required]"
+msgid " [${formats} required]"
+msgstr " [${formats} required]"
+
 #. Default: " [reserved MeetingManagers]"
 msgid " [reserved MeetingManagers]"
 msgstr " [reserved MeetingManagers]"
@@ -2716,9 +2720,9 @@ msgstr "If an annex is marked as \"Confidential\" by a meeting manager, followin
 msgid "annex_editor_may_insert_barcode_descr"
 msgstr "When using documents scanning, by default only MeetingManagers may insert a barcode.  When checked, any annex editor will be able to insert a barcode into it."
 
-#. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not be kept because it requires a PDF file in the destination configuration, please contact system administrator."
-msgid "annex_not_kept_because_only_pdf_annex_type_warning"
-msgstr "The item was duplicated but the annex with title \"${annexTitle}\" was not be kept because it requires a PDF file in the destination configuration, please contact system administrator."
+#. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not kept because the annex type used in the destination configuration only accepts these formats: ${formats}, please contact system administrator."
+msgid "annex_not_kept_because_format_not_accepted_warning"
+msgstr "The item was duplicated but the annex with title \"${annexTitle}\" was not kept because the annex type used in the destination configuration only accepts these formats: ${formats}, please contact system administrator."
 
 #. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not kept because using a scan_id, please contact system administrator."
 msgid "annex_not_kept_because_using_scan_id"

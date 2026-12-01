@@ -4590,8 +4590,8 @@ msgstr ""
 msgid "annex_show_preview_not_kept"
 msgstr ""
 
-#. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not be kept because it requires a PDF file in the destination configuration, please contact system administrator."
-msgid "annex_not_kept_because_only_pdf_annex_type_warning"
+#. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not kept because the annex type used in the destination configuration only accepts these formats: ${formats}, please contact system administrator."
+msgid "annex_not_kept_because_format_not_accepted_warning"
 msgstr ""
 
 #. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not kept because using a scan_id, please contact system administrator."
@@ -6160,6 +6160,10 @@ msgstr ""
 
 #. Default: " [holds scan_id]"
 msgid " [holds scan_id]"
+msgstr ""
+
+#. Default: " [${formats} required]"
+msgid " [${formats} required]"
 msgstr ""
 
 #. Default: " [reserved MeetingManagers]"
