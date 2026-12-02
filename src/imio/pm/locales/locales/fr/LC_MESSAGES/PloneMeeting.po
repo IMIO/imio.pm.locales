@@ -15,17 +15,13 @@ msgstr ""
 "Domain: PloneMeeting\n"
 "X-is-fallback-for: fr-be fr-ca fr-lu fr-mc fr-ch fr-fr\n"
 
-#. Default: " [PDF required]"
-msgid " [PDF required]"
-msgstr " [format PDF requis]"
-
 #. Default: " [holds scan_id]"
 msgid " [holds scan_id]"
 msgstr " [contient un QR code]"
 
-#. Default: " [only previewable]"
-msgid " [only previewable]"
-msgstr " [seulement en prévisualisation]"
+#. Default: " [${formats} required]"
+msgid " [${formats} required]"
+msgstr " [${formats} requis]"
 
 #. Default: " [reserved MeetingManagers]"
 msgid " [reserved MeetingManagers]"
@@ -427,10 +423,6 @@ msgstr "L'élément \"${element}\" a été délié."
 #. Default: "Elements displayed are only elements you can access in iA.Vision."
 msgid "Elements displayed are only elements you can access in iA.Vision."
 msgstr "Les éléments affichés sont ceux auxquels vous avez accès dans iA.Vision.<br />Cochez les élément à lier et décochez les éléments déjà liés que vous souhaitez délier."
-
-#. Default: "Elements to export in PDF"
-msgid "Elements to export in PDF"
-msgstr "Inclure les éléments suivants"
 
 #. Default: "Emergency"
 msgid "Emergency while presenting in other MC"
@@ -2748,9 +2740,9 @@ msgstr "Si une annexe est marquée comme \"Confidentielle\" par un gestionnaire 
 msgid "annex_editor_may_insert_barcode_descr"
 msgstr "Lorsque le scanning de documents est activé, les gestionnaires de séances peuvent insérer un QR code dans une annexe PDF éditable.  Si coché, les membres du groupe proposant pouvant éditer l'annexe pourront également y insérer un QR code."
 
-#. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not be kept because it requires a PDF file in the destination configuration, please contact system administrator."
-msgid "annex_not_kept_because_only_pdf_annex_type_warning"
-msgstr "Le point a été dupliqué mais l'annexe ayant le titre \"${annexTitle}\" n'a pas été gardée car le type d'annexe utilisé dans la configuration de séance de destination requiert un fichier PDF, contactez votre administrateur système si nécessaire."
+#. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not kept because the annex type used in the destination configuration only accepts these formats: ${formats}, please contact system administrator."
+msgid "annex_not_kept_because_format_not_accepted_warning"
+msgstr "Le point a été dupliqué mais l'annexe ayant le titre \"${annexTitle}\" n'a pas été gardée car le type d'annexe utilisé dans la configuration de séance de destination n'accepte que ces formats : ${formats}, contactez votre administrateur système si nécessaire."
 
 #. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not kept because using a scan_id, please contact system administrator."
 msgid "annex_not_kept_because_using_scan_id"
@@ -4025,10 +4017,6 @@ msgstr "Annexes"
 #. Default: "Votes"
 msgid "existing_votes"
 msgstr "Votes"
-
-#. Default: "Select elements to export in the unique PDF file, disabled (greyed) annexes are not PDF documents."
-msgid "export_pdf_descr"
-msgstr "<p class='discreet'>Cette action permet de grouper des documents PDF dans un PDF unique.  Dans la liste des annexes, les annexes grisées ne sont pas des documents PDF et ne peuvent pas être sélectionnées.</p>"
 
 #. Default: "External linked elements"
 msgid "external_linked_elements"
@@ -5357,10 +5345,6 @@ msgstr "Il y a ${nb} tâche(s) prévues pour cette nuit."
 #. Default: "Nil"
 msgid "nil"
 msgstr "Néant"
-
-#. Default: "No annex is currently defined for this element."
-msgid "no_annexes"
-msgstr "Aucun(e)."
 
 #. Default: "Attributes \"assembly\" and \"attendees\" can't be used together."
 msgid "no_assembly_and_attendees"

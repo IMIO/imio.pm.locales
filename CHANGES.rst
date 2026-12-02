@@ -12,6 +12,23 @@ Changelog
   as the item associated groups may be used as extra groups managing item.
   See #DLIBBDC-3383.
   [gbastien]
+- Replaced msgid `annex_not_kept_because_only_pdf_annex_type_warning` by
+  `annex_not_kept_because_format_not_accepted_warning` and added msgid
+  ` [${formats} required]` in `PloneMeeting` domain, annex types `only_pdf`
+  is replaced by `accepted_formats`.
+  [gbastien]
+- Added msgids `template_annex_type`, `template_annex_type_descr`, `template_annex_data_expr`
+  and `template_annex_data_expr_descr` in `collective.documentgenerator` domain
+  for the new `ConfigurablePODTemplate` fields of `Products.PloneMeeting`.
+  [gbastien]
+- Removed msgids ` [only previewable]`, ` [PDF required]`, `Elements to export in PDF`,
+  `export_pdf_descr` and `no_annexes` from `PloneMeeting` domain, the item export
+  PDF form, its vocabulary and the checkbox widget now come from `imio.annex`
+  that provides these translations in the `imio.annex` domain.
+  [gbastien]
+- Added msgid `Annex types` in `eea` domain for the new items dashboard
+  faceted filter.
+  [gbastien]
 
 
 4.2.31rc6 (2026-11-16)

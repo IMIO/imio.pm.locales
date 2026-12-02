@@ -45,3 +45,19 @@ msgstr "Expression au format TAL permettant de générer le titre de l'annexe st
 #. Default: "Define here a TAL expression that will be used to define the title for when storing this POD template as annex.  This is only relevant if you select an annex type in the field here above."
 msgid "store_as_annex_title_expr_descr"
 msgstr "Encodez ici une expression au format TAL permettant de définir le titre qui sera utilisé pour l'annexe contenant ce modèle de document POD généré.  Ceci n'a de sens que si quelque chose est sélectionné dans le champ ci-dessus."
+
+#. Default: "Use an annex as template"
+msgid "template_annex_type"
+msgstr "Utiliser une annexe comme modèle"
+
+#. Default: "If you select an annex type here, the document is generated from the annex of this type of the element instead of the file of this POD template: the first annex of this type that the user may see and that may be generated in every available format of this POD template (an ODT annex for odt, doc, docx and rtf, an ODS annex for ods, csv, xls and xlsx, both for pdf), no odt file is required on this POD template.  This POD template may only be generated when the element holds such an annex.  As this annex may be added by any user able to add annexes, it is generated with a context only holding the data defined in the field here under."
+msgid "template_annex_type_descr"
+msgstr "Si vous sélectionnez un type d'annexe ici, le document est généré depuis l'annexe de ce type de l'élément au lieu du fichier de ce modèle de document POD : la première annexe de ce type que l'utilisateur peut voir et qui peut être générée dans chaque format disponible de ce modèle (une annexe ODT pour odt, doc, docx et rtf, une annexe ODS pour ods, csv, xls et xlsx, les deux pour pdf), aucun fichier odt n'est requis sur ce modèle.  Ce modèle ne peut être généré que si l'élément contient une telle annexe.  Comme cette annexe peut être ajoutée par tout utilisateur pouvant ajouter des annexes, elle est générée avec un contexte ne contenant que les données définies dans le champ ci-dessous."
+
+#. Default: "Data available in the annex used as template"
+msgid "template_annex_data_expr"
+msgstr "Données disponibles dans l'annexe utilisée comme modèle"
+
+#. Default: "TAL expression returning a dict, its keys are the only names available in the annex used as template.  Values must be texts or None.  A value may also be an image (like the signature of a person), to insert with the POD statement 'do cell from+ document(content=signature, wrapInPara=False)' in an ODS or 'do text from document(content=signature)' in an ODT, nothing is inserted when its value is None.  The expression receives the usual names: 'context' and 'obj', the element the document is generated on, 'item' or 'meeting' depending on this element ('meeting' is also the meeting of an item), 'pod_template', 'tool', 'cfg', 'user', 'catalog' and the utils ('pm_utils', 'imio_history_utils', ...).  For example : python: {'title': context.Title(), 'signature': portal.contacts.person1.signature}"
+msgid "template_annex_data_expr_descr"
+msgstr "Expression au format TAL retournant un dictionnaire, ses clés sont les seuls noms disponibles dans l'annexe utilisée comme modèle.  Les valeurs doivent être des textes ou None.  Une valeur peut aussi être une image (comme la signature d'une personne), à insérer avec l'instruction POD 'do cell from+ document(content=signature, wrapInPara=False)' dans un ODS ou 'do text from document(content=signature)' dans un ODT, rien n'est inséré quand sa valeur est None.  L'expression reçoit les noms habituels : 'context' et 'obj', l'élément sur lequel le document est généré, 'item' ou 'meeting' selon cet élément ('meeting' est aussi la séance d'un point), 'pod_template', 'tool', 'cfg', 'user', 'catalog' et les utilitaires ('pm_utils', 'imio_history_utils', ...).  Exemple : python: {'title': context.Title(), 'signature': portal.contacts.person1.signature}"

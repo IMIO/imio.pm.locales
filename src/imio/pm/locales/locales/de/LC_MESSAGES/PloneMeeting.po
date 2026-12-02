@@ -15,16 +15,12 @@ msgstr ""
 "Domain: PloneMeeting\n"
 "X-Is-Fallback-For: de-be de-at de-li de-lu de-ch de-de\n"
 
-#. Default: " [PDF required]"
-msgid " [PDF required]"
-msgstr ""
-
 #. Default: " [holds scan_id]"
 msgid " [holds scan_id]"
 msgstr ""
 
-#. Default: " [only previewable]"
-msgid " [only previewable]"
+#. Default: " [${formats} required]"
+msgid " [${formats} required]"
 msgstr ""
 
 #. Default: " [reserved MeetingManagers]"
@@ -426,10 +422,6 @@ msgstr ""
 
 #. Default: "Elements displayed are only elements you can access in iA.Vision."
 msgid "Elements displayed are only elements you can access in iA.Vision."
-msgstr ""
-
-#. Default: "Elements to export in PDF"
-msgid "Elements to export in PDF"
 msgstr ""
 
 #. Default: "Emergency"
@@ -2747,8 +2739,8 @@ msgstr ""
 msgid "annex_editor_may_insert_barcode_descr"
 msgstr ""
 
-#. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not be kept because it requires a PDF file in the destination configuration, please contact system administrator."
-msgid "annex_not_kept_because_only_pdf_annex_type_warning"
+#. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not kept because the annex type used in the destination configuration only accepts these formats: ${formats}, please contact system administrator."
+msgid "annex_not_kept_because_format_not_accepted_warning"
 msgstr ""
 
 #. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not kept because using a scan_id, please contact system administrator."
@@ -4034,10 +4026,6 @@ msgstr "Anhänge"
 #. Default: "Votes"
 msgid "existing_votes"
 msgstr "Abstimmungen"
-
-#. Default: "Select elements to export in the unique PDF file, disabled (greyed) annexes are not PDF documents."
-msgid "export_pdf_descr"
-msgstr ""
 
 #. Default: "External linked elements"
 msgid "external_linked_elements"
@@ -5369,10 +5357,6 @@ msgstr ""
 #. Default: "Nil"
 msgid "nil"
 msgstr "Null"
-
-#. Default: "No annex is currently defined for this element."
-msgid "no_annexes"
-msgstr "Für diesen TOP ist kein Anhang vorhanden."
 
 #. Default: "Attributes \"assembly\" and \"attendees\" can't be used together."
 #, fuzzy
