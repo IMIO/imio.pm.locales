@@ -1630,6 +1630,10 @@ msgstr "Interface das es erlaubt einen speziellen Zope 3-Adapter zu verwenden um
 msgid "PloneMeeting_label_meetingConfigsToCloneTo"
 msgstr ""
 
+#. Default: "Meeting configs to clone to fields editable if"
+msgid "PloneMeeting_label_meetingConfigsToCloneToEditFieldsTALExpr"
+msgstr ""
+
 #. Default: "Meeting deadline date"
 msgid "PloneMeeting_label_meetingDeadlineDate"
 msgstr ""
@@ -1673,6 +1677,10 @@ msgstr "Anpassung an das Datenmodell"
 
 #. Default: "Motivation"
 msgid "PloneMeeting_label_motivation"
+msgstr ""
+
+#. Default: "Motivation (suite)"
+msgid "PloneMeeting_label_motivationSuite"
 msgstr ""
 
 #. Default: "Needed follow-up"
@@ -2254,10 +2262,6 @@ msgstr ""
 
 #. Default: "The position of this attendee was changed for the ${number} following item(s)"
 msgid "The position of this attendee was changed for the ${number} following item(s)"
-msgstr ""
-
-#. Default: "The proposing group"
-msgid "The proposing group"
 msgstr ""
 
 #. Default: "There was an error during annex conversion, please contact system administrator."
@@ -3527,6 +3531,10 @@ msgstr ""
 
 #. Default: "You can not set \"Is linked to previous row\" to \"Yes\" if the previous row is not a delay-aware adviser, check row for group \"${groupName}\"."
 msgid "custom_adviser_is_linked_to_previous_row_with_non_delay_aware_adviser_previous_row"
+msgstr ""
+
+#. Default: "You can not set \"Is linked to previous row\" to \"Yes\" if the previous row is not for the same group, check row for group \"${groupName}\"."
+msgid "custom_adviser_can_not_is_linked_to_previous_row_with_other_group"
 msgstr ""
 
 #. Default: "There is a problem with a delay in the \"Delay left alert\" column, please check encoded value for group \"${groupName}\", you can not enter a value in this column if no value is defined in the \"Delay\" column.  Leave field empty if not relevant."
@@ -4839,15 +4847,23 @@ msgstr ""
 msgid "item_wf_val_states_itemcreated_mandatory"
 msgstr ""
 
+#. Default: "The group managing item of the \"Item created\" level must be \"The proposing group (Creators)\"."
+msgid "item_wf_val_states_itemcreated_group_managing_item_creators_error"
+msgstr ""
+
 #. Default: "You can not remove the \"Item created\" line that but mandatorily be the first line."
 msgid "item_wf_val_states_itemcreated_must_exist"
+msgstr ""
+
+#. Default: "The \"validated\" line may only be defined once, must be the last line, can not be enabled, must use \"validate\" as transition, \"backToValidated\" as back transition, \"proposing_group__observers\" as group managing item and no extra groups managing item (only titles and condition may be changed)."
+msgid "item_wf_val_states_validated_wrong_definition"
 msgstr ""
 
 #. Default: "Identifiers used in the configuration must respect following format: one single word (no spaces) without accents or special characters."
 msgid "item_wf_val_states_wrong_identifier_format"
 msgstr ""
 
-#. Default: "This will generate the item validation part before the \"Validated\" state.  When nothing enabled, items will be created \"Validated\", if some values are selected, then the first (\"itemcreated\") must be selected."
+#. Default: "This will generate the item validation part before the \"Validated\" state.  When nothing enabled, items will be created \"Validated\", if some values are selected, then the first (\"itemcreated\") must be selected.  A \"validated\" line may optionally be added as last line, it does not create a new state and can not be enabled, it is used to change the \"Validated\" state title, the \"validate\" and \"backToValidated\" transitions titles and to define a condition (\"available_on\") on the \"validate\" transition, it must use \"validate\" as transition, \"backToValidated\" as back transition, \"proposing_group__observers\" as group managing item and no extra groups managing item.  The condition is not checked for Managers, it is evaluated even if the user may not validate the item, the \"may_validate\" variable (default result) is available so the condition may restrict (python: may_validate and ...) or bypass (python: may_validate or ...) the default behavior, \"shortcut\" and \"back_transition\" variables are also available in the condition.  When the condition is False, the transition is not displayed, the condition may also return pm_utils.no('My message') (a text or a msgid) so the transition is displayed but can not be triggered and the message explains why.  Note that the \"backToValidated\" transition is the \"Remove from meeting\" action, changing its title will change it everywhere."
 msgid "item_wf_validation_levels_descr"
 msgstr ""
 
@@ -5150,6 +5166,10 @@ msgstr "Ähnlich wie bei den Interfaces für TOP können die Statusübergänge i
 
 #. Default: "Select here the other meetingConfigs the user will be able to clone an item of this meetingConfig to"
 msgid "meeting_configs_to_clone_to_descr"
+msgstr ""
+
+#. Default: "Specify here a TAL expression that will make every meeting configs to clone to fields editable.  Leave empty if fields are editable when the item is editable."
+msgid "meeting_configs_to_clone_to_edit_fields_tal_expr_descr"
 msgstr ""
 
 #. Default: "Management of meeting configurations"
@@ -5918,6 +5938,14 @@ msgstr "TOP die in dieser Sitzung präsentiert wurden"
 msgid "preview_grouped_annexes"
 msgstr ""
 
+#. Default: "The proposing group (${suffix_title})"
+msgid "proposing_group_managing_item"
+msgstr ""
+
+#. Default: "The associated groups (${suffix_title})"
+msgid "associated_groups_managing_item"
+msgstr ""
+
 #. Default: "Proposing group is not available for user."
 msgid "proposing_group_not_available"
 msgstr ""
@@ -5948,6 +5976,10 @@ msgstr ""
 
 #. Default: "Public meeting"
 msgid "public"
+msgstr ""
+
+#. Default: "Public meeting (ending)"
+msgid "public_ending"
 msgstr ""
 
 #. Default: "Public meeting (advice)"
@@ -6256,6 +6288,10 @@ msgstr ""
 
 #. Default: "Closed door"
 msgid "secret"
+msgstr ""
+
+#. Default: "Closed door (ending)"
+msgid "secret_ending"
 msgstr ""
 
 #. Default: "Closed door (advice)"
@@ -7173,6 +7209,10 @@ msgstr ""
 
 #. Default: "Hide the decision to the proposing group when it is under writing (complementary: excepted for power observers \"${po}\")"
 msgid "wa_hide_decisions_when_under_writing_excepted_po"
+msgstr ""
+
+#. Default: "You selected some workflow adaptations that are not compatible with configuration of field \"Item workflow validation levels\" here under, please correct."
+msgid "wa_item_validation_levels_dependency"
 msgstr ""
 
 #. Default: "Add shortcuts in the item validation process (excepted to the \"validated\" state)"
