@@ -5,7 +5,10 @@ Changelog
 4.2.31rc8 (unreleased)
 ----------------------
 
-- Nothing changed yet.
+- Adapted msgid `template_annex_data_expr_descr` in `collective.documentgenerator`
+  domain, `view` is available in the expression and an annex used as template
+  may render XHTML with `xhtml` and a text with `text`.
+  [gbastien]
 
 
 4.2.31rc7 (2026-12-08)
