@@ -22,6 +22,9 @@ Changelog
 - Added msgid `Annex types` in `eea` domain for the new items dashboard
   faceted filter.
   [gbastien]
+- Added msgid `after_decision` in `PloneMeeting` domain, used to prefix item decision
+  annex types in the items dashboard `Annex types` faceted filter.
+  [gbastien]
 - Added msgids `category_not_available_for_proposing_group` and
   `classifier_not_available_for_proposing_group`.
   [gbastien]
