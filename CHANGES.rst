@@ -2,7 +2,7 @@ Changelog
 =========
 
 
-4.2.31rc7 (unreleased)
+4.2.31rc7 (2026-12-08)
 ----------------------
 
 - Added missing msgid `custom_adviser_can_not_is_linked_to_previous_row_with_other_group`.
