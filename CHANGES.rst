@@ -5,7 +5,18 @@ Changelog
 4.2.34rc13 (unreleased)
 -----------------------
 
-- Nothing changed yet.
+- Replaced msgid `annex_not_kept_because_only_pdf_annex_type_warning` by
+  `annex_not_kept_because_format_not_accepted_warning` and added msgid
+  ` [${formats} required]` in `PloneMeeting` domain, annex types `only_pdf`
+  is replaced by `accepted_formats`.
+  [gbastien]
+- Added msgids `template_annex_type`, `template_annex_type_descr`, `template_annex_data_expr`
+  and `template_annex_data_expr_descr` in `collective.documentgenerator` domain
+  for the new `ConfigurablePODTemplate` fields of `Products.PloneMeeting`.
+  [gbastien]
+- Added msgid `after_decision` in `PloneMeeting` domain, used to prefix item decision
+  annex types in the items dashboard `Annex types` faceted filter.
+  [gbastien]
 
 
 4.2.34rc12 (2026-11-26)

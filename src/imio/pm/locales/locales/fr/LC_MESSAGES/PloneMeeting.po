@@ -23,6 +23,10 @@ msgstr " [déjà dans une session de signature électronique non \"finalisée\"]
 msgid " [holds scan_id]"
 msgstr " [contient un QR code]"
 
+#. Default: " [${formats} required]"
+msgid " [${formats} required]"
+msgstr " [${formats} requis]"
+
 #. Default: " [reserved MeetingManagers]"
 msgid " [reserved MeetingManagers]"
 msgstr " [réservé aux gestionnaires de séances]"
@@ -2734,6 +2738,10 @@ msgstr "Vous ne pouvez pas définir plusieurs configurations pour le même \"Typ
 msgid "advisers_config_descr"
 msgstr "À utiliser uniquement pour définir plusieurs types de contenu \"Avis\", un type de contenu par défaut est déjà disponible dans l'application.  <span class='highlight-red'>NE CHANGEZ CETTE VALEUR QUE SI VOUS ÊTES ABSOLUMENT CERTAIN DE CE QUE VOUS FAITES!</span>"
 
+#. Default: "After decision"
+msgid "after_decision"
+msgstr "Après décision"
+
 #. Default: "When an annex using this annex type will be updated by the scan document automatic process, the annex type will be changed to the selected category.  If nothing is selected, the original annex type will remain"
 msgid "after_scan_change_annex_type_to_descr"
 msgstr "Lorsqu'une annexe qui utilise ce type d'annexe sera mise à jour par la procédure de scan de documents, le type d'annexe sera automatiquement changé vers celui sélectionné ici.  Si rien n'est sélectionné, le type d'annexe original sera gardé."
@@ -2784,9 +2792,9 @@ msgstr "Si une annexe est marquée comme \"Confidentielle\" par un gestionnaire 
 msgid "annex_editor_may_insert_barcode_descr"
 msgstr "Lorsque le scanning de documents est activé, les gestionnaires de séances peuvent insérer un QR code dans une annexe PDF éditable.  Si coché, les membres du groupe proposant pouvant éditer l'annexe pourront également y insérer un QR code."
 
-#. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not be kept because it requires a PDF file in the destination configuration, please contact system administrator."
-msgid "annex_not_kept_because_only_pdf_annex_type_warning"
-msgstr "Le point a été dupliqué mais l'annexe ayant le titre \"${annexTitle}\" n'a pas été gardée car le type d'annexe utilisé dans la configuration de séance de destination requiert un fichier PDF, contactez votre administrateur système si nécessaire."
+#. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not kept because the annex type used in the destination configuration only accepts these formats: ${formats}, please contact system administrator."
+msgid "annex_not_kept_because_format_not_accepted_warning"
+msgstr "Le point a été dupliqué mais l'annexe ayant le titre \"${annexTitle}\" n'a pas été gardée car le type d'annexe utilisé dans la configuration de séance de destination n'accepte que ces formats : ${formats}, contactez votre administrateur système si nécessaire."
 
 #. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not kept because using a scan_id, please contact system administrator."
 msgid "annex_not_kept_because_using_scan_id"

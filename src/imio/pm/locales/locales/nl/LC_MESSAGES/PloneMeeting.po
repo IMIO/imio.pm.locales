@@ -24,6 +24,10 @@ msgstr ""
 msgid " [holds scan_id]"
 msgstr ""
 
+#. Default: " [${formats} required]"
+msgid " [${formats} required]"
+msgstr ""
+
 #. Default: " [reserved MeetingManagers]"
 msgid " [reserved MeetingManagers]"
 msgstr ""
@@ -2728,6 +2732,10 @@ msgstr ""
 msgid "advisers_config_descr"
 msgstr ""
 
+#. Default: "After decision"
+msgid "after_decision"
+msgstr ""
+
 #. Default: "When an annex using this annex type will be updated by the scan document automatic process, the annex type will be changed to the selected category.  If nothing is selected, the original annex type will remain"
 msgid "after_scan_change_annex_type_to_descr"
 msgstr ""
@@ -2778,8 +2786,8 @@ msgstr ""
 msgid "annex_editor_may_insert_barcode_descr"
 msgstr ""
 
-#. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not be kept because it requires a PDF file in the destination configuration, please contact system administrator."
-msgid "annex_not_kept_because_only_pdf_annex_type_warning"
+#. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not kept because the annex type used in the destination configuration only accepts these formats: ${formats}, please contact system administrator."
+msgid "annex_not_kept_because_format_not_accepted_warning"
 msgstr ""
 
 #. Default: "The item was duplicated but the annex with title \"${annexTitle}\" was not kept because using a scan_id, please contact system administrator."
