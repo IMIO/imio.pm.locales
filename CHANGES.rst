@@ -2,7 +2,7 @@ Changelog
 =========
 
 
-4.2.31rc8 (unreleased)
+4.2.31rc8 (2026-12-09)
 ----------------------
 
 - Adapted msgid `template_annex_data_expr_descr` in `collective.documentgenerator`
