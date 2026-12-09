@@ -9,6 +9,9 @@ Changelog
   domain, `view` is available in the expression and an annex used as template
   may render XHTML with `xhtml` and a text with `text`.
   [gbastien]
+- Added msgid `after_decision` in `PloneMeeting` domain, used to prefix item decision
+  annex types in the items dashboard `Annex types` faceted filter.
+  [gbastien]
 
 
 4.2.31rc7 (2026-12-08)
