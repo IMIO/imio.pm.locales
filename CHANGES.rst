@@ -2,9 +2,44 @@ Changelog
 =========
 
 
-4.2.33.7 (unreleased)
----------------------
+4.2.31rc10 (unreleased)
+-----------------------
 
+- Nothing changed yet.
+
+
+4.2.31rc9 (2026-12-10)
+----------------------
+
+- Completed `css_transforms_descr` French translation, replaced content is not
+  found when searching and items and meetings are reindexed when replaced CSS
+  classes change.
+  See #DLIBBDC-4243.
+  [gbastien]
+
+
+4.2.31rc8 (2026-12-09)
+----------------------
+
+- Adapted msgid `template_annex_data_expr_descr` in `collective.documentgenerator`
+  domain, `view` is available in the expression and an annex used as template
+  may render XHTML with `xhtml` and a text with `text`.
+  [gbastien]
+- Added msgid `after_decision` in `PloneMeeting` domain, used to prefix item decision
+  annex types in the items dashboard `Annex types` faceted filter.
+  [gbastien]
+
+
+4.2.31rc7 (2026-12-08)
+----------------------
+
+- Added missing msgid `custom_adviser_can_not_is_linked_to_previous_row_with_other_group`.
+  [gbastien]
+- Added msgid `associated_groups_managing_item` and adapted the
+  `Item WF validation levels extra groups managing item description.` translation
+  as the item associated groups may be used as extra groups managing item.
+  See #DLIBBDC-3383.
+  [gbastien]
 - Replaced msgid `annex_not_kept_because_only_pdf_annex_type_warning` by
   `annex_not_kept_because_format_not_accepted_warning` and added msgid
   ` [${formats} required]` in `PloneMeeting` domain, annex types `only_pdf`
@@ -22,17 +57,27 @@ Changelog
 - Added msgid `Annex types` in `eea` domain for the new items dashboard
   faceted filter.
   [gbastien]
-- Added msgid `after_decision` in `PloneMeeting` domain, used to prefix item decision
-  annex types in the items dashboard `Annex types` faceted filter.
+
+
+4.2.31rc6 (2026-11-16)
+----------------------
+
+- Adapted `item_wf_validation_levels_descr` and the `Item WF validation levels available on description.`
+  translations as the `available_on` of the `validated` level of `MeetingConfig.itemWFValidationLevels`
+  receives the `may_validate` default result and decides, it may restrict or bypass it.
+  See #DLIBBDC-3383.
   [gbastien]
-- Completed `css_transforms_descr` French translation, replaced content is not
-  found when searching and items and meetings are reindexed when replaced CSS
-  classes change.
-  See #DLIBBDC-4243.
+- Removed msgid `validation_level_available_on_not_satisfied` and completed
+  `item_wf_validation_levels_descr` and the `Item WF validation levels available on description.`
+  translations to explain that when the `available_on` of the `validated` level is `False`
+  the transition is not displayed and that it may return `pm_utils.no('My message')`
+  so the transition is displayed but not triggerable with an explanation message.
+  See #DLIBBDC-3383.
   [gbastien]
-- Added msgids `category_not_available_for_proposing_group` and
-  `classifier_not_available_for_proposing_group`.
-  [gbastien]
+
+4.2.31rc5 (2026-11-04)
+----------------------
+
 - Added msgids `wa_no_meeting`, `wa_no_meeting_conflicts` and
   `wa_added_no_meeting_error` for the `no_meeting` workflow adaptation.
   [gbastien]
@@ -45,6 +90,24 @@ Changelog
 - Added msgids `Update restricted copy groups for selected elements` and
   `update-restricted-copy-groups-batch-action-but` for the new
   `update-restricted-copy-groups-batch-action` batch action.
+  [gbastien]
+- Added msgids for the `MeetingConfig.itemWFValidationLevels` columns
+  `group_managing_item`, `extra_groups_managing_item` and `available_on`
+  (`datagridfield` domain) and msgid
+  `item_wf_val_states_itemcreated_group_managing_item_creators_error`.
+  See #MPMCHAC-5.
+  [gbastien]
+
+4.2.31rc4 (2026-10-16)
+----------------------
+
+- Added msgids `category_not_available_for_proposing_group` and
+  `classifier_not_available_for_proposing_group`.
+  [gbastien]
+- Added msgids `item_wf_val_states_validated_wrong_definition` and
+  `validation_level_available_on_not_satisfied` and adapted
+  `item_wf_validation_levels_descr` to explain the optional `validated` row
+  of `MeetingConfig.itemWFValidationLevels`. See #DLIBBDC-3383.
   [gbastien]
 
 4.2.33.6 (2026-09-29)
@@ -82,8 +145,8 @@ Changelog
 - Added translations for `MeetingItem.privacy` new values.
   [gbastien]
 
-4.2.33.2 (2026-05-20)
----------------------
+4.2.31rc3 (2026-06-09)
+----------------------
 
 - Added translations for new value `labels_config_update_labels_access_cache` used in
   `MeetingConfig.labelsConfig.update_local_roles`.
@@ -178,10 +241,14 @@ Changelog
 4.2.25 (2025-05-05)
 -------------------
 
-- Added translation for `icon_help_isAcceptableOutOfMeeting`.
-  [gbastien]
 - Added translations for `MeetingConfig.customAdvisers`
   new `is_delay_calendar_days` column related functionality.
+  [gbastien]
+
+4.2.24.1 (2025-04-16)
+---------------------
+
+- Added translation for `icon_help_isAcceptableOutOfMeeting`.
   [gbastien]
 
 4.2.24 (2025-03-24)
@@ -200,7 +267,6 @@ Changelog
 
 4.2.22 (2025-02-03)
 -------------------
-
 - Added translations for `can_not_unselect_plone_group_meetingconfig`.
   [gbastien]
 - Added translations related to only previewable annexes not duplicated.
@@ -211,21 +277,36 @@ Changelog
 - Overrided `collective.iconifiedcategory` translation of
   `Show preview description.` to be more specific regarding `PloneMeeting`.
   [gbastien]
+- Added translations for new privacies `public_ending` and `secret_ending`.
+  [gbastien]
 
-4.2.21 (2024-11-07)
--------------------
+4.2.20.3 (2024-11-12)
+---------------------
+
+- Added translations for `MeetingConfig.meetingConfigsToCloneToEditFieldsTALExpr`.
+  [gbastien]
+
+4.2.20.2 (2024-10-16)
+---------------------
+
+- Added translations for `PloneMeeting_label_motivationSuite`.
+  [gbastien]
+
+4.2.20.1 (2024-10-02)
+---------------------
 
 - Removed unused translation `restricted_copy_groups_item_descr`.
   [gbastien]
 - Added translations for `PloneMeeting_label_emergencyMotivation`.
+  [gbastien]
+- Added translation for `any_validation_state_waiting_advices`,
+  removed every `...__or__proposed__or__..._waiting_advices` translations.
   [gbastien]
 
 4.2.20 (2024-09-25)
 -------------------
 
 - Fixed typo in french translation of `PloneMeeting_label_itemPreferredMeetingStates`.
-  [gbastien]
-- Added translation for new `MeetingItem.emergencyMotivation` field.
   [gbastien]
 
 4.2.19 (2024-06-10)
