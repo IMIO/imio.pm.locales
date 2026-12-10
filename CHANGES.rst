@@ -2,7 +2,7 @@ Changelog
 =========
 
 
-4.2.34rc13 (unreleased)
+4.2.34rc13 (2026-12-10)
 -----------------------
 
 - Replaced msgid `annex_not_kept_because_only_pdf_annex_type_warning` by
