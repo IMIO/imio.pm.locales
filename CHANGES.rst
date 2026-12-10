@@ -5,7 +5,11 @@ Changelog
 4.2.31rc9 (unreleased)
 ----------------------
 
-- Nothing changed yet.
+- Completed `css_transforms_descr` French translation, replaced content is not
+  found when searching and items and meetings are reindexed when replaced CSS
+  classes change.
+  See #DLIBBDC-4243.
+  [gbastien]
 
 
 4.2.31rc8 (2026-12-09)
