@@ -17,6 +17,11 @@ Changelog
 - Added msgid `after_decision` in `PloneMeeting` domain, used to prefix item decision
   annex types in the items dashboard `Annex types` faceted filter.
   [gbastien]
+- Completed `css_transforms_descr` French translation, replaced content is not
+  found when searching and items and meetings are reindexed when replaced CSS
+  classes change.
+  See #DLIBBDC-4243.
+  [gbastien]
 
 
 4.2.34rc12 (2026-11-26)
