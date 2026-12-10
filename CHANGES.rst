@@ -2,7 +2,7 @@ Changelog
 =========
 
 
-4.2.31rc9 (unreleased)
+4.2.31rc9 (2026-12-10)
 ----------------------
 
 - Completed `css_transforms_descr` French translation, replaced content is not
