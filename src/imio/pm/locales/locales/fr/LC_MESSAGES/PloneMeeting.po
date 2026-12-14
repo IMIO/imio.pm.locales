@@ -3770,6 +3770,10 @@ msgstr "<span style='color: green;'>Ce champ n'est éditable que par les gestion
 msgid "descr_field_vieawable_by_everyone_once_meeting_decided"
 msgstr "<span style='color: green;'>Ce champ n'est éditable que par les gestionnaires de séances, consultable par les super observateurs ayant accès à la séance et <strong>consultable par tout le monde seulement lorsque la séance est décidée</strong></span>"
 
+#. Default: "If \"Yes\", the item reference is added to the folder name or to the filename prefix of the annexes of each item."
+msgid "descr_include_item_reference"
+msgstr "Si \"Oui\", la référence du point sera ajoutée au nom du dossier ou au préfixe du nom de fichier des annexes de chaque point."
+
 #. Default: "You can choose to not store the generated document, if selected, annexes to sign will be stored and will use the proposed signatories."
 msgid "descr_store_generated_document"
 msgstr "Par défaut le document généré sera stocké comme annexe sur le point, sélectionnez \"Non\" si le document ne doit pas être stocké. <span class='highlight-red'>Attention si vous sélectionnez \"Oui\" et que le document est déjà stocké, rien ne sera fait. Si vous sélectionnez \"Oui et écraser si existant\" ceci ne sera pas appliqué si l'annexe existante est \"Signée\" ou que vous n'avez pas la permission de la supprimer, si une annexe signée doit être signée à nouveau, il faut la supprimer auparavant. Si vous utilisez la signature électronique, pour ajouter des annexes à signer sur un élément déjà dans une session (sans le stocker à nouveau), sélectionnez \"Non\".</span>"
@@ -6820,6 +6824,10 @@ msgstr "Échéance pour valider les points en urgence"
 #. Default: "In and out moves"
 msgid "title_in_and_out_moves"
 msgstr "Entrées et sorties (assemblée)"
+
+#. Default: "Include item reference?"
+msgid "title_include_item_reference"
+msgstr "Inclure la référence du point?"
 
 #. Default: "Meeting number"
 msgid "title_meeting_number"

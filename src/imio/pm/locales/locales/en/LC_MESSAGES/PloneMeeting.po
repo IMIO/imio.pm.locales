@@ -3752,6 +3752,10 @@ msgstr "<span style='color: green;'>This field is only editable by meeting manag
 msgid "descr_field_vieawable_by_everyone_once_meeting_decided"
 msgstr "<span style='color: green;'>This field is only editable by meeting managers but viewable by everyone once meeting is decided</span>"
 
+#. Default: "If \"Yes\", the item reference is added to the folder name or to the filename prefix of the annexes of each item."
+msgid "descr_include_item_reference"
+msgstr "If \"Yes\", the item reference is added to the folder name or to the filename prefix of the annexes of each item."
+
 #. Default: "You can choose to not store the generated document, if selected, annexes to sign will be stored and will use the proposed signatories."
 msgid "descr_store_generated_document"
 msgstr "You can choose to not store the generated document, if selected, annexes to sign will be stored and will use the proposed signatories."
@@ -6792,6 +6796,10 @@ msgstr "Deadline for validating late items"
 #. Default: "In and out moves"
 msgid "title_in_and_out_moves"
 msgstr "In and out moves"
+
+#. Default: "Include item reference?"
+msgid "title_include_item_reference"
+msgstr "Include item reference?"
 
 #. Default: "Meeting number"
 msgid "title_meeting_number"

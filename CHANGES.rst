@@ -5,7 +5,9 @@ Changelog
 4.2.34rc14 (unreleased)
 -----------------------
 
-- Nothing changed yet.
+- Added msgids `title_include_item_reference` and `descr_include_item_reference`
+  in `PloneMeeting` domain, used by the download annexes as Zip batch action.
+  [gbastien]
 
 
 4.2.34rc13 (2026-12-10)
