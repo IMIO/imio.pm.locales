@@ -3698,6 +3698,10 @@ msgstr "<span style='color: green;'>Ce champ n'est éditable que par les gestion
 msgid "descr_field_vieawable_by_everyone_once_meeting_decided"
 msgstr "<span style='color: green;'>Ce champ n'est éditable que par les gestionnaires de séances, consultable par les super observateurs ayant accès à la séance et <strong>consultable par tout le monde seulement lorsque la séance est décidée</strong></span>"
 
+#. Default: "If \"Yes\", the item reference is added to the folder name or to the filename prefix of the annexes of each item."
+msgid "descr_include_item_reference"
+msgstr "Si \"Oui\", la référence du point sera ajoutée au nom du dossier ou au préfixe du nom de fichier des annexes de chaque point."
+
 #. Default: "You are just able to see visible elements here. Please consult the \"manage\" box here opposite."
 msgid "description_only_see_visible_items"
 msgstr "Vous êtes seulement autorisé à consulter les éléments visibles.  Utilisez la boîte \"Gestion\" ci-contre pour consulter le contenu que vous pouvez voir."
@@ -6660,6 +6664,10 @@ msgstr "Échéance pour valider les points en urgence"
 #. Default: "In and out moves"
 msgid "title_in_and_out_moves"
 msgstr "Entrées et sorties (assemblée)"
+
+#. Default: "Include item reference?"
+msgid "title_include_item_reference"
+msgstr "Inclure la référence du point?"
 
 #. Default: "Meeting number"
 msgid "title_meeting_number"

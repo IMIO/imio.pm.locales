@@ -46,6 +46,9 @@ Changelog
   `update-restricted-copy-groups-batch-action-but` for the new
   `update-restricted-copy-groups-batch-action` batch action.
   [gbastien]
+- Added msgids `title_include_item_reference` and `descr_include_item_reference`
+  in `PloneMeeting` domain, used by the download annexes as Zip batch action.
+  [gbastien]
 
 4.2.33.6 (2026-09-29)
 ---------------------

@@ -3680,6 +3680,10 @@ msgstr "<span style='color: green;'>This field is only editable by meeting manag
 msgid "descr_field_vieawable_by_everyone_once_meeting_decided"
 msgstr "<span style='color: green;'>This field is only editable by meeting managers but viewable by everyone once meeting is decided</span>"
 
+#. Default: "If \"Yes\", the item reference is added to the folder name or to the filename prefix of the annexes of each item."
+msgid "descr_include_item_reference"
+msgstr "If \"Yes\", the item reference is added to the folder name or to the filename prefix of the annexes of each item."
+
 #. Default: "You are just able to see visible elements here. Please consult the \"manage\" box here opposite."
 msgid "description_only_see_visible_items"
 msgstr "You are just able to see visible elements here. Please consult the \"manage\" box here opposite."
@@ -6632,6 +6636,10 @@ msgstr "Deadline for validating late items"
 #. Default: "In and out moves"
 msgid "title_in_and_out_moves"
 msgstr "In and out moves"
+
+#. Default: "Include item reference?"
+msgid "title_include_item_reference"
+msgstr "Include item reference?"
 
 #. Default: "Meeting number"
 msgid "title_meeting_number"
