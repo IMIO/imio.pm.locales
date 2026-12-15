@@ -2,7 +2,7 @@ Changelog
 =========
 
 
-4.2.34rc15 (unreleased)
+4.2.34rc15 (2026-12-15)
 -----------------------
 
 - Adapted `after_scan_change_annex_type_to_title` and `after_scan_change_annex_type_to_descr`
