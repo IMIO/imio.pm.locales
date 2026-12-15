@@ -5,7 +5,10 @@ Changelog
 4.2.34rc15 (unreleased)
 -----------------------
 
-- Nothing changed yet.
+- Adapted `after_scan_change_annex_type_to_title` and `after_scan_change_annex_type_to_descr`
+  in `PloneMeeting` domain (fr/en) to be generic, the annex type is changed when the signed
+  version is received, from the scan document process or from an `imio.esign` session.
+  [gbastien]
 
 
 4.2.34rc14 (2026-12-14)
