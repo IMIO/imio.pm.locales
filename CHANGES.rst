@@ -36,6 +36,8 @@ Changelog
   `update-restricted-copy-groups-batch-action-but` for the new
   `update-restricted-copy-groups-batch-action` batch action.
   [gbastien]
+- Removed the no-op `initialize` function and its `five:registerPackage` registration.
+  [chris-adam]
 
 4.2.33.6 (2026-09-29)
 ---------------------
