@@ -2,7 +2,7 @@ Changelog
 =========
 
 
-4.2.31rc10 (unreleased)
+4.2.31rc10 (2026-12-22)
 -----------------------
 
 - Added msgids `title_include_item_reference` and `descr_include_item_reference`
