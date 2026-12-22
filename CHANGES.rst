@@ -2,7 +2,7 @@ Changelog
 =========
 
 
-4.2.34rc16 (unreleased)
+4.2.34rc16 (2026-12-22)
 -----------------------
 
 - Added msgids `event_item_validated`, `itemValidated_mail_subject` and
