@@ -4019,6 +4019,10 @@ msgstr "Un tema ha sido removido de una reunión"
 msgid "event_item_unpresented_owner"
 msgstr ""
 
+#. Default: "An item has been validated (notify \"MeetingManagers\")"
+msgid "event_item_validated"
+msgstr ""
+
 #. Default: "A late item was just validated (notify \"MeetingManagers\")"
 #, fuzzy
 msgid "event_late_item"
@@ -4604,6 +4608,14 @@ msgstr "Usted puede acceder a este tema aqui: ${objectUrl}."
 #, fuzzy
 msgid "itemUnpresented_mail_subject"
 msgstr "${meetingConfigTitle} - Uno de sus temas: ${itemTitle}, ha sido removido de una reunión."
+
+#. Default: "The item is entitled \"${itemTitle}\". You can access this item here: ${objectUrl}.\n\nAction was done by \"${transitionActor}\".\nComments: ${transitionComments}."
+msgid "itemValidated_mail_body"
+msgstr ""
+
+#. Default: "${meetingConfigTitle} - An item has been validated - ${itemTitle}"
+msgid "itemValidated_mail_subject"
+msgstr ""
 
 #. Default: "Item duplication"
 msgid "item_action_duplication"

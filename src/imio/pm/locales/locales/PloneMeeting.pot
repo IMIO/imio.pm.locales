@@ -2504,6 +2504,10 @@ msgstr ""
 msgid "event_late_item"
 msgstr ""
 
+#. Default: "An item has been validated (notify \"MeetingManagers\")"
+msgid "event_item_validated"
+msgstr ""
+
 #. Default: "An item has been inserted into a meeting (notify the \"Creators\")"
 msgid "event_item_presented"
 msgstr ""
@@ -3386,6 +3390,14 @@ msgstr ""
 
 #. Default: "The item is entitled \"${itemTitle}\". You can access this item here: ${objectUrl}.\n\nAction was done by \"${transitionActor}\".\nComments: ${transitionComments}."
 msgid "lateItem_mail_body"
+msgstr ""
+
+#. Default: "${meetingConfigTitle} - An item has been validated - ${itemTitle}"
+msgid "itemValidated_mail_subject"
+msgstr ""
+
+#. Default: "The item is entitled \"${itemTitle}\". You can access this item here: ${objectUrl}.\n\nAction was done by \"${transitionActor}\".\nComments: ${transitionComments}."
+msgid "itemValidated_mail_body"
 msgstr ""
 
 #. Default: "${meetingConfigTitle} - A \"late\" item has been presented into meeting ${meetingLongTitle}."
