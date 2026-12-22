@@ -5,7 +5,9 @@ Changelog
 4.2.34rc16 (unreleased)
 -----------------------
 
-- Nothing changed yet.
+- Added msgids `event_item_validated`, `itemValidated_mail_subject` and
+  `itemValidated_mail_body` in `PloneMeeting` domain.
+  [gbastien]
 
 
 4.2.34rc15 (2026-12-15)
