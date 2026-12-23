@@ -3994,6 +3994,10 @@ msgstr ""
 msgid "event_item_unpresented_owner"
 msgstr ""
 
+#. Default: "An item has been validated (notify \"MeetingManagers\")"
+msgid "event_item_validated"
+msgstr ""
+
 #. Default: "A late item was just validated (notify \"MeetingManagers\")"
 #, fuzzy
 msgid "event_late_item"
@@ -4561,6 +4565,14 @@ msgstr ""
 
 #. Default: "${meetingConfigTitle} - Item was removed from meeting - ${itemTitle}"
 msgid "itemUnpresented_mail_subject"
+msgstr ""
+
+#. Default: "The item is entitled \"${itemTitle}\". You can access this item here: ${objectUrl}.\n\nAction was done by \"${transitionActor}\".\nComments: ${transitionComments}."
+msgid "itemValidated_mail_body"
+msgstr ""
+
+#. Default: "${meetingConfigTitle} - An item has been validated - ${itemTitle}"
+msgid "itemValidated_mail_subject"
 msgstr ""
 
 #. Default: "Item duplication"

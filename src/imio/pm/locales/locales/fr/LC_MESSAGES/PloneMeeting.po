@@ -4002,6 +4002,10 @@ msgstr "Un point a été retiré d'une séance (prévient les créateurs du grou
 msgid "event_item_unpresented_owner"
 msgstr "Un point a été retiré d'une séance (prévient l'auteur du point)"
 
+#. Default: "An item has been validated (notify \"MeetingManagers\")"
+msgid "event_item_validated"
+msgstr "Un point a été validé (prévient les gestionnaires de séances)"
+
 #. Default: "A late item was just validated (notify \"MeetingManagers\")"
 msgid "event_late_item"
 msgstr "Un point en urgence vient d'être validé (prévient les gestionnaires de séances)"
@@ -4584,6 +4588,19 @@ msgstr ""
 #. Default: "${meetingConfigTitle} - Item was removed from meeting - ${itemTitle}"
 msgid "itemUnpresented_mail_subject"
 msgstr "${meetingConfigTitle} - Point retiré de la séance - ${itemTitle}"
+
+#. Default: "The item is entitled \"${itemTitle}\". You can access this item here: ${objectUrl}.\n\nAction was done by \"${transitionActor}\".\nComments: ${transitionComments}."
+msgid "itemValidated_mail_body"
+msgstr ""
+"L'objet du point est \"${itemTitle}\".\n"
+"Accédez au point ici: ${objectUrl}.\n"
+"\n"
+"Action exécutée par \"${transitionActor}\".\n"
+"Commentaire: ${transitionComments}."
+
+#. Default: "${meetingConfigTitle} - An item has been validated - ${itemTitle}"
+msgid "itemValidated_mail_subject"
+msgstr "${meetingConfigTitle} - Un point a été validé - ${itemTitle}"
 
 #. Default: "Item duplication"
 msgid "item_action_duplication"

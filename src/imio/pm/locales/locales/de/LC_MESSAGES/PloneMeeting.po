@@ -4010,6 +4010,10 @@ msgstr "Ein TOP wurde von einer Sitzung zurückgezogen"
 msgid "event_item_unpresented_owner"
 msgstr ""
 
+#. Default: "An item has been validated (notify \"MeetingManagers\")"
+msgid "event_item_validated"
+msgstr ""
+
 #. Default: "A late item was just validated (notify \"MeetingManagers\")"
 #, fuzzy
 msgid "event_late_item"
@@ -4588,6 +4592,14 @@ msgstr "Die Sitzung ist folgende: ${meetingTitle}."
 #, fuzzy
 msgid "itemUnpresented_mail_subject"
 msgstr "Einer Ihrer TOP, ${itemTitle}, wurde von einer Sitzung gestrichen. Diese Sitzung kann noch im Erstellungsstatus sein und ist deshalb nicht zugreifbar."
+
+#. Default: "The item is entitled \"${itemTitle}\". You can access this item here: ${objectUrl}.\n\nAction was done by \"${transitionActor}\".\nComments: ${transitionComments}."
+msgid "itemValidated_mail_body"
+msgstr ""
+
+#. Default: "${meetingConfigTitle} - An item has been validated - ${itemTitle}"
+msgid "itemValidated_mail_subject"
+msgstr ""
 
 #. Default: "Item duplication"
 msgid "item_action_duplication"
